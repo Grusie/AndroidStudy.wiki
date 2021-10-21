@@ -11,8 +11,7 @@
 ---
 
 - 앱 리소스
-- 플랫폼 리소스
-https://github.com/Grusie/AndroidStudy/issues/1#issue-1032488387
+- 플랫폼 리소스![Screenshot_1634818806](https://user-images.githubusercontent.com/75468060/138285656-a8b9cf93-c833-43a9-bea4-72ab76d1d6db.png)
 
 ### 앱 리소스 사용하기
 
