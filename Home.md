@@ -35,6 +35,7 @@
     **values**	단순 값으로 이용되는 리소스
     **xml**	특정 디렉터리가 정의되지 않은 나머지 XML 파일
     **font**	글꼴 리소스
+    > 
     - 리소스 파일 규칙
     1. 리소스 디렉토리명은 고정이며, 개발자가 임의로 이름을 붙인 디렉터리를 만들 수 없다.
     2. 파일명은 values에 추가하는 파일을 제외하고는 모두 자바의 이름 작성 규칙을 지켜야 한다.
@@ -83,7 +84,7 @@
 
 ### XML 이미지 태그들
 
-- **<shape>**	shape값은 rectangle oval line ring 중에서 선택할 수 있음,도형을 의미하며  android:shape="rectangle"처럼 shape 속성을 이용해 도형의 타입을 지정.                                                
+- **<shape>**	shape값은 rectangle oval line ring 중에서 선택할 수 있음,도형을 의미하며  android:shape="rectangle"처럼 shape 속성을 이용해 도형의 타입을 지정.          
 **<corners>**	shape값이 rectangle일 때만 적용,동근 모서리를 그리는 데 사용.
 **<gradient>**	그라데이션 색상 지원
 **<size>**	도형의 크기 지정
