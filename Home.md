@@ -7,7 +7,7 @@
 리소스란 정적인 자원을 나타낸다.
 
 ### 리소스의 종류
-
+[XML 이미지 태그들 64294f2f78d843358c6117560c4c37a8.csv](https://github.com/Grusie/AndroidStudy/files/7389356/XML.64294f2f78d843358c6117560c4c37a8.csv)
 ---
 
 - 앱 리소스
