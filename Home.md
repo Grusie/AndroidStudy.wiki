@@ -24,18 +24,18 @@
     - 모듈을 만들면 res라는 디렉터리가 생성이 된다.
     - 안드로이드 앱의 리소스 목록
     
-    > **animator**	속성 애니메이션 XML
-    **anim**	트윈 애니메이션 XML
-    **color**	색상 상태 목록 정의 XML
-    **drawable**	이미지 리소스
+    **`animator`**	속성 애니메이션 XML
+    **`anim`**	트윈 애니메이션 XML
+    **`color`**	색상 상태 목록 정의 XML
+    **`drawable`**	이미지 리소스
     **mipmap**	앱 실행 아이콘 리소스
     **layout**	레이아웃 XML
     **menu**	메뉴 구성XML
-    **raw**	원시 형태로 이용되는 리소스 파일
+    **raw**	        원시 형태로 이용되는 리소스 파일
     **values**	단순 값으로 이용되는 리소스
-    **xml**	특정 디렉터리가 정의되지 않은 나머지 XML 파일
-    **font**	글꼴 리소스
-    > 
+    **xml**	        특정 디렉터리가 정의되지 않은 나머지 XML 파일
+    **font**	        글꼴 리소스
+    
     - 리소스 파일 규칙
     1. 리소스 디렉토리명은 고정이며, 개발자가 임의로 이름을 붙인 디렉터리를 만들 수 없다.
     2. 파일명은 values에 추가하는 파일을 제외하고는 모두 자바의 이름 작성 규칙을 지켜야 한다.
@@ -84,7 +84,7 @@
 
 ### XML 이미지 태그들
 
-- **<shape>**	shape값은 rectangle oval line ring 중에서 선택할 수 있음,도형을 의미하며  android:shape="rectangle"처럼 shape 속성을 이용해 도형의 타입을 지정.          
+**<shape>**	shape값은 rectangle oval line ring 중에서 선택할 수 있음,도형을 의미하며  android:shape="rectangle"처럼 shape 속성을 이용해 도형의 타입을 지정.                                                
 **<corners>**	shape값이 rectangle일 때만 적용,동근 모서리를 그리는 데 사용.
 **<gradient>**	그라데이션 색상 지원
 **<size>**	도형의 크기 지정
@@ -97,9 +97,8 @@
 
 앱을 기기에서 설치하면 나타나는 실행 아이콘의 이미지 리소스가 저장되는 디렉터리
 
-> drawable과 mipmap의 차이점
+drawable과 mipmap의 차이점
 drawable에 런처 아이콘을 넣을 경우
 - 실행기기의 픽셀밀도에 따라 해상도를 다르게 출력
 mipmap 사용 시
 - 출력되는 이미지 크기에 따라 해상도를 다르게 출력해 줌 (빅 런처 모드 등)
->
