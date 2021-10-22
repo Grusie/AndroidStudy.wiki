@@ -87,7 +87,7 @@
         android:src="@drawable/gradient_box"/>
 ```
 
-![Screenshot_1634818806.png](09%20%E1%84%85%E1%85%B5%E1%84%89%E1%85%A9%E1%84%89%E1%85%B3%20%E1%84%92%E1%85%AA%E1%86%AF%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5%20d799f5e1cf28482880456b430d0d8215/Screenshot_1634818806.png)
+![Screenshot_1634818806](https://user-images.githubusercontent.com/75468060/138413886-01d388b4-0939-4b92-bb76-6a29f960ac7a.JPG)
 
 ---
 
