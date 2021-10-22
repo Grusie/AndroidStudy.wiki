@@ -269,8 +269,8 @@ binding.textView.setTextSize(resources.getDimension(R.dimen.txt_size))
 
 - 안드로이드 플랫폼이 제공하는 리소스들이다.
 - 프로젝트 탐색 창 보기 옵션을 [Packages]로 설정 후 [Libraries]항목에서 확인 가능하다.
+![Untitled 1](https://user-images.githubusercontent.com/75468060/138414037-ff49bcef-5d27-419e-9372-94e80a8ee9d9.png)
 
-![Untitled](09%20%E1%84%85%E1%85%B5%E1%84%89%E1%85%A9%E1%84%89%E1%85%B3%20%E1%84%92%E1%85%AA%E1%86%AF%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%84%80%E1%85%B5%20d799f5e1cf28482880456b430d0d8215/Untitled%201.png)
 
 플랫폼 라이브러리 확인
 
